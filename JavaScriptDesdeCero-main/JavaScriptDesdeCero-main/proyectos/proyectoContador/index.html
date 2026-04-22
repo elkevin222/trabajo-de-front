@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Contador</h1>
+        <h2 id="mensaje" class="numerador">¡Llegaste a 10!</h2>
+        <span id="numero">0</span>
+        <div class="botones-container">
+            <button class="btn btn-subir" onclick="aumentar()">Aumentar</button>
+            <button class="btn btn-bajar" onclick="decrementar()">Decrementar</button>
+            <button class="btn btn-reset" onclick="resetear()">Resetear</button>
+        </div>
+    </div>
+    <script src="contador.js"></script>
+</body>
+</html>
