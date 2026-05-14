@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: rgb(23, 41, 56);
+}
+
+.contenedor{
+    width: 400px;
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.3);
+}
+
+.grupo{
+    margin-bottom: 60px;
+}
+
+h2{
+    margin-bottom: 20px;
+    font-size: 40px;
+    color: #222;
+}
+
+input[type="range"]{
+    width: 180px;
+    accent-color: #7c6cff;
+}
+
+.valor{
+    margin-top: 15px;
+    font-size: 45px;
+    font-weight: bold;
+    color: #222;
+}
