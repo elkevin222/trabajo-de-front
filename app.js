@@ -20,4 +20,4 @@ rojo.addEventListener("input", Color);
 verde.addEventListener("input", Color);
 azul.addEventListener("input", Color);
 
-Color();
+Color()
